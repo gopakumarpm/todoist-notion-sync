@@ -33,7 +33,8 @@
     "Social Media": "415cac84-3da6-818e-bb92-fe9966c4af5a",
     "Instagram": "415cac84-3da6-81af-9c49-f729cf93b8d7",
     "YouTube": "415cac84-3da6-81a8-b880-c4666a1c4724",
-    "LinkedIn": "415cac84-3da6-8193-b349-f6691f53a754"
+    "LinkedIn": "415cac84-3da6-8193-b349-f6691f53a754",
+    "Consulting": "42ccac84-3da6-81d8-8e6b-cbf7091c0bbc"
   },
   "todoist_project_map": {
     "6g67XXC7mxGQVVm2": "CredSuvidha",
@@ -68,7 +69,8 @@
     "6hxg5gFx4wCVJM26": "Social Media",
     "6hxg5j3mhgQJ9FqW": "Instagram",
     "6hxg5j5GpqWMq9M6": "YouTube",
-    "6hxg5j546W7q4RPq": "LinkedIn"
+    "6hxg5j546W7q4RPq": "LinkedIn",
+    "6j6vqH9CpPx6x5jF": "Consulting"
   },
   "sync_settings": {
     "auto_create_notion_db_for_new_projects": true,
